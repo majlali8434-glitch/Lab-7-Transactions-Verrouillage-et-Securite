@@ -43,7 +43,8 @@
 
 ## 11.Gestion des privilèges (GRANT / REVOKE) et Audit 
 
-![Uploading image.png…]()
+<img width="1880" height="1065" alt="image" src="https://github.com/user-attachments/assets/3207f069-be82-4816-97c6-de450c66ab14" />
+
 
 
 
