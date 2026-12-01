@@ -38,10 +38,13 @@
 
 ## 10.Sécurité et Création d'utilisateurs et rôles
 
-![Uploading image.png…]() 
+<img width="1880" height="1065" alt="image" src="https://github.com/user-attachments/assets/58f228c6-0d5f-4a97-9380-b2fc133dd435" /> 
 
 
-## 11.Gestion des privilèges (GRANT / REVOKE) et Audit
+## 11.Gestion des privilèges (GRANT / REVOKE) et Audit 
+
+![Uploading image.png…]()
+
 
 
 
